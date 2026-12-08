@@ -1,0 +1,7 @@
+Cascade Ridge Outfitters is a fictional brand created for Iterable + Databricks demos.
+Logo, icon and product illustrations: original artwork.
+
+Hero photos (Unsplash License), color-graded:
+- heroes/hero-cold-front.jpg     processingly       https://unsplash.com/photos/GtH_NSAGPIM
+- heroes/hero-next-trip.jpg      Adi Yusuf          https://unsplash.com/photos/j-UTH7jAnUs
+- heroes/hero-back-in-stock.jpg  Febe Vanermen      https://unsplash.com/photos/D38VcH0GIrE
